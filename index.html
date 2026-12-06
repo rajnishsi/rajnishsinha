@@ -1,0 +1,1011 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Rajnish Sinha — AI Program & Delivery Leader | AI Governance</title>
+<meta name="description" content="Program leader with 23+ years delivering global digital transformation and enterprise e-commerce programs, now architecting governed multi-agent AI systems." />
+<meta name="author" content="Rajnish Sinha" />
+<meta name="theme-color" content="#10141C" />
+
+<!-- Open Graph / LinkedIn Preview -->
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Rajnish Sinha — Program Governance × AI Systems" />
+<meta property="og:description" content="23+ years leading enterprise delivery across SAP Commerce, Adobe Commerce & SFMC — now building production multi-agent AI platforms with DPDP & NIST AI RMF governance." />
+
+<!-- Inline SVG Favicon -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23F0A63C'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='700' font-size='28' fill='%2310141C'%3ERS%3C/text%3E%3C/svg%3E" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --bg:#10141C;
+    --panel:#1A202C;
+    --panel-2:#232B39;
+    --line:#2A3242;
+    --text:#F2EFE9;
+    --caption:#8892A0;
+    --amber:#F0A63C;
+    --amber-dim:#a97a3a;
+    --green:#48BB78;
+    --radius:10px;
+    --display: 'Space Grotesk', sans-serif;
+    --body: 'Inter', sans-serif;
+    --mono: 'IBM Plex Mono', monospace;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:var(--body); line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit; text-decoration:none;}
+  h1,h2,h3,h4{font-family:var(--display); margin:0; letter-spacing:-0.015em;}
+  .mono{font-family:var(--mono);}
+  .wrap{max-width:1080px; margin:0 auto; padding:0 24px;}
+  :focus-visible{outline:2px solid var(--amber); outline-offset:3px;}
+
+  /* ---------- NAV ---------- */
+  nav.topnav{
+    position:sticky; top:0; z-index:50;
+    background:rgba(16,20,28,0.88); backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  .navrow{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:14px 24px; max-width:1080px; margin:0 auto; gap:16px; flex-wrap:wrap;
+  }
+  .brand{display:flex; align-items:center; gap:10px; cursor:pointer;}
+  .brand-mark{
+    width:34px;height:34px;border-radius:8px;
+    background:linear-gradient(135deg,var(--amber),#c97f2a);
+    display:flex;align-items:center;justify-content:center;
+    font-family:var(--display); font-weight:700; color:#10141C; font-size:15px;
+  }
+  .brand-name{font-family:var(--display); font-weight:600; font-size:15px;}
+  .navlinks{display:flex; gap:4px; align-items:center;}
+  .navlinks button{
+    background:none; border:none; color:var(--caption); font-family:var(--body);
+    font-size:14px; padding:8px 14px; border-radius:7px; cursor:pointer;
+    transition:color .15s, background .15s;
+  }
+  .navlinks button:hover{color:var(--text); background:var(--panel);}
+  .navlinks button.active{color:var(--amber); background:var(--panel);}
+
+  .vis-toggle{
+    display:flex; align-items:center; gap:9px; font-size:12px; color:var(--caption);
+    font-family:var(--mono); border:1px solid var(--line); padding:6px 11px; border-radius:20px;
+  }
+  .switch{
+    width:34px; height:18px; border-radius:20px; background:var(--panel-2);
+    border:1px solid var(--line); position:relative; cursor:pointer; flex-shrink:0;
+  }
+  .switch .knob{
+    position:absolute; top:1px; left:1px; width:14px; height:14px; border-radius:50%;
+    background:var(--caption); transition:transform .18s, background .18s;
+  }
+  body.mode-full .switch{background:rgba(240,166,60,0.18); border-color:var(--amber-dim);}
+  body.mode-full .switch .knob{transform:translateX(16px); background:var(--amber);}
+  .vis-toggle .label-public, .vis-toggle .label-full{transition:color .15s;}
+  body:not(.mode-full) .vis-toggle .label-public{color:var(--amber);}
+  body.mode-full .vis-toggle .label-full{color:var(--amber);}
+
+  /* ---------- SECTIONS ---------- */
+  section.view{display:none; padding:56px 0 88px;}
+  section.view.active{display:block;}
+
+  /* ---------- HERO ---------- */
+  .hero{padding:48px 0 36px; display:grid; grid-template-columns:1.15fr 0.85fr; gap:48px; align-items:center;}
+  .eyebrow{
+    font-family:var(--mono); font-size:11.5px; color:var(--amber); letter-spacing:0.08em;
+    text-transform:uppercase; margin-bottom:14px; display:inline-block;
+  }
+  .hero h1{font-size:44px; line-height:1.12; font-weight:700; max-width:580px;}
+  .hero p.sub{color:var(--caption); font-size:15.5px; margin-top:18px; max-width:520px;}
+  .hero-ctas{margin-top:28px; display:flex; gap:12px; flex-wrap:wrap;}
+  .btn{
+    font-family:var(--body); font-size:14px; font-weight:600; padding:11px 20px;
+    border-radius:8px; cursor:pointer; border:1px solid transparent; transition:transform .12s, background .15s, border-color .15s;
+    display:inline-flex; align-items:center; gap:8px;
+  }
+  .btn:hover{transform:translateY(-1px);}
+  .btn-primary{background:var(--amber); color:#10141C;}
+  .btn-ghost{background:transparent; border-color:var(--line); color:var(--text);}
+  .btn-ghost:hover{border-color:var(--amber-dim);}
+
+  .mini-diagram{
+    position:relative; aspect-ratio:4/3; background:var(--panel);
+    border:1px solid var(--line); border-radius:14px; overflow:hidden;
+  }
+  .mini-diagram svg{position:absolute; inset:0; width:100%; height:100%;}
+  .mini-node{
+    position:absolute; transform:translate(-50%,-50%);
+    background:var(--panel-2); border:1px solid var(--line); border-radius:20px;
+    padding:6px 13px; font-family:var(--mono); font-size:10.5px; color:var(--caption);
+    white-space:nowrap; z-index:2;
+  }
+  .mini-node.hot{border-color:var(--amber-dim); color:var(--amber); background:#1d222d;}
+  .mini-pulse{
+    position:absolute; width:8px; height:8px; border-radius:50%; background:var(--amber);
+    transform:translate(-50%,-50%); animation:pulse 2.4s ease-in-out infinite; z-index:1;
+  }
+  @keyframes pulse{
+    0%,100%{box-shadow:0 0 0 0 rgba(240,166,60,0.5);}
+    50%{box-shadow:0 0 0 12px rgba(240,166,60,0);}
+  }
+  @media (prefers-reduced-motion:reduce){ .mini-pulse{animation:none;} }
+
+  /* credentials strip */
+  .creds{display:flex; gap:9px; flex-wrap:wrap; margin-top:36px;}
+  .cred-chip{
+    font-family:var(--mono); font-size:11.5px; color:var(--caption);
+    border:1px solid var(--line); border-radius:20px; padding:6px 13px;
+    display:inline-flex; align-items:center; gap:7px; background:rgba(26,32,44,0.45);
+  }
+  .cred-dot{width:5px;height:5px;border-radius:50%; background:var(--amber); flex-shrink:0;}
+
+  /* section headers */
+  .section-head{margin-bottom:32px;}
+  .section-head .eyebrow{margin-bottom:8px;}
+  .section-head h2{font-size:28px; font-weight:600;}
+  .section-head p{color:var(--caption); margin-top:10px; max-width:650px; font-size:15px;}
+
+  /* project cards grid */
+  .proj-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:18px;}
+  .proj-card{
+    background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:22px;
+    cursor:pointer; transition:border-color .15s, transform .15s;
+    display:flex; flex-direction:column; justify-content:space-between;
+  }
+  .proj-card:hover{border-color:var(--amber-dim); transform:translateY(-2px);}
+  .proj-card .status{
+    font-family:var(--mono); font-size:11px; padding:3px 9px; border-radius:12px;
+    display:inline-block; margin-bottom:14px; width:fit-content;
+  }
+  .status.live{background:rgba(240,166,60,0.14); color:var(--amber);}
+  .status.build{background:rgba(122,134,153,0.16); color:var(--caption);}
+  .proj-card h3{font-size:17px; margin-bottom:8px;}
+  .proj-card p{color:var(--caption); font-size:13.5px; margin:0;}
+  .proj-card .stack{margin-top:16px; padding-top:12px; border-top:1px solid var(--line); font-family:var(--mono); font-size:11px; color:var(--caption);}
+
+  /* governance & frameworks strip */
+  .gov-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:16px; margin-top:24px;}
+  .gov-card{background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:20px;}
+  .gov-card h4{font-size:15px; color:var(--text); margin-bottom:6px;}
+  .gov-card p{font-size:13px; color:var(--caption); margin:0;}
+
+  /* project detail */
+  .project-detail{display:none;}
+  .project-detail.active{display:block; padding-top:4px;}
+  .back-link{
+    font-family:var(--mono); font-size:12.5px; color:var(--caption); background:none; border:none;
+    cursor:pointer; margin-bottom:22px; padding:0; display:inline-flex; align-items:center; gap:6px;
+  }
+  .back-link:hover{color:var(--amber);}
+  .pd-header{display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:16px; margin-bottom:8px;}
+  .pd-header h2{font-size:30px;}
+  .pd-tagline{color:var(--caption); font-size:15px; max-width:680px; margin-top:8px;}
+
+  .problem-strip{
+    display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin:32px 0 44px;
+  }
+  .ps-box{background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:18px;}
+  .ps-box .k{font-family:var(--mono); font-size:11px; color:var(--amber); text-transform:uppercase; letter-spacing:.06em; margin-bottom:8px; display:block;}
+  .ps-box p{font-size:13.5px; color:var(--text); margin:0;}
+
+  /* diagram */
+  .diagram-section{margin:44px 0;}
+  .diagram-wrap{
+    display:grid; grid-template-columns:1.3fr 0.9fr; gap:20px; align-items:stretch;
+  }
+  .diagram-canvas{
+    position:relative; aspect-ratio:4/2.6; background:var(--panel);
+    border:1px solid var(--line); border-radius:14px; overflow:hidden;
+  }
+  .rbac-boundary{
+    position:absolute; border:1px dashed var(--amber-dim); border-radius:10px;
+    background:rgba(240,166,60,0.04);
+  }
+  .rbac-label{
+    position:absolute; font-family:var(--mono); font-size:10px; color:var(--amber-dim);
+    text-transform:uppercase; letter-spacing:.05em;
+  }
+  .node-btn{
+    position:absolute; transform:translate(-50%,-50%);
+    background:var(--panel-2); border:1px solid var(--line); color:var(--text);
+    font-family:var(--body); font-size:11.5px; font-weight:500; text-align:center;
+    padding:9px 11px; border-radius:9px; cursor:pointer; width:126px; z-index:2;
+    transition:border-color .15s, background .15s, transform .15s;
+  }
+  .node-btn:hover{transform:translate(-50%,-50%) translateY(-2px);}
+  .node-btn.selected{border-color:var(--amber); background:rgba(240,166,60,0.14); color:var(--amber);}
+  .detail-panel{
+    background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:22px;
+    display:flex; flex-direction:column; gap:14px;
+  }
+  .detail-panel h4{font-size:16px; font-family:var(--display);}
+  .detail-panel .tag{font-family:var(--mono); font-size:10.5px; color:var(--amber); text-transform:uppercase; letter-spacing:.06em;}
+  .detail-row{font-size:13px;}
+  .detail-row .lbl{color:var(--caption); font-family:var(--mono); font-size:10.5px; text-transform:uppercase; letter-spacing:.05em; display:block; margin-bottom:4px;}
+  .detail-row p{margin:0; color:var(--text);}
+  .diagram-hint{color:var(--caption); font-size:12.5px; margin-top:12px;}
+
+  /* feature/benefit table */
+  .fb-table{margin:40px 0; border:1px solid var(--line); border-radius:12px; overflow:hidden;}
+  .fb-row{border-bottom:1px solid var(--line);}
+  .fb-row:last-child{border-bottom:none;}
+  .fb-row-head{
+    display:grid; grid-template-columns:1fr 1fr 32px; gap:14px; padding:16px 20px;
+    cursor:pointer; align-items:center; background:var(--panel);
+  }
+  .fb-row-head:hover{background:var(--panel-2);}
+  .fb-col-label{font-family:var(--mono); font-size:10px; color:var(--amber); text-transform:uppercase; letter-spacing:.06em; display:block; margin-bottom:4px;}
+  .fb-feature, .fb-benefit{font-size:13.5px;}
+  .fb-chevron{color:var(--caption); font-size:15px; text-align:right; transition:transform .15s;}
+  .fb-row.open .fb-chevron{transform:rotate(90deg); color:var(--amber);}
+  .fb-row-body{max-height:0; overflow:hidden; transition:max-height .22s ease; background:var(--panel-2);}
+  .fb-row.open .fb-row-body{max-height:220px;}
+  .fb-row-body p{margin:0; padding:16px 20px; font-size:13px; color:var(--caption);}
+
+  /* governance callout */
+  .gov-callout{
+    margin:36px 0; border-left:3px solid var(--amber); background:var(--panel);
+    padding:20px 24px; border-radius:0 12px 12px 0;
+  }
+  .gov-callout .tag{font-family:var(--mono); font-size:11px; color:var(--amber); text-transform:uppercase; letter-spacing:.06em; margin-bottom:8px; display:block;}
+  .gov-callout p{margin:0; font-size:14px; color:var(--text);}
+
+  /* evidence links */
+  .evidence{display:flex; gap:12px; flex-wrap:wrap; margin:32px 0;}
+  .ev-link{
+    display:inline-flex; align-items:center; gap:8px; border:1px solid var(--line); border-radius:8px;
+    padding:10px 16px; font-size:12.5px; font-family:var(--mono); color:var(--text);
+    transition:border-color .15s;
+  }
+  a.ev-link:hover{border-color:var(--amber-dim); color:var(--amber);}
+  .ev-link .dot{width:6px;height:6px;border-radius:50%; background:var(--amber);}
+  .ev-locked{color:var(--caption);}
+  .ev-locked .dot{background:var(--caption);}
+
+  /* experience timeline */
+  .timeline{border-left:1px solid var(--line); margin-left:8px; padding-left:28px;}
+  .tl-item{position:relative; padding-bottom:36px;}
+  .tl-item::before{
+    content:''; position:absolute; left:-33px; top:5px; width:9px; height:9px; border-radius:50%;
+    background:var(--amber); border:2px solid var(--bg); box-shadow:0 0 0 1px var(--line);
+  }
+  .tl-item .role{font-family:var(--display); font-size:17px; font-weight:600;}
+  .tl-item .co{color:var(--amber); font-size:13px; font-family:var(--mono); margin-top:2px;}
+  .tl-item .dates{color:var(--caption); font-size:12px; font-family:var(--mono); margin-top:2px;}
+  .tl-bullets{margin:12px 0 0; padding-left:18px; color:var(--text); font-size:13.5px; max-width:720px;}
+  .tl-bullets li{margin-bottom:8px;}
+  .tl-more{margin-top:8px;}
+  .tl-more button{
+    background:none; border:1px solid var(--line); color:var(--caption); font-family:var(--mono);
+    font-size:12px; padding:8px 14px; border-radius:8px; cursor:pointer;
+  }
+  .tl-more button:hover{color:var(--amber); border-color:var(--amber-dim);}
+  .tl-early{display:none;}
+  .tl-early.show{display:block;}
+
+  /* contact */
+  .contact-grid{display:grid; grid-template-columns:1fr 1fr; gap:40px;}
+  .contact-note{color:var(--caption); font-size:14.5px; max-width:410px;}
+  .field{margin-bottom:16px;}
+  .field label{display:block; font-family:var(--mono); font-size:11px; color:var(--caption); text-transform:uppercase; letter-spacing:.05em; margin-bottom:7px;}
+  .field input, .field textarea{
+    width:100%; background:var(--panel); border:1px solid var(--line); border-radius:8px;
+    padding:11px 13px; color:var(--text); font-family:var(--body); font-size:14px;
+  }
+  .field input:focus, .field textarea:focus{border-color:var(--amber); outline:none;}
+  .field textarea{resize:vertical; min-height:110px;}
+  .form-status{margin-top:12px; font-family:var(--mono); font-size:12.5px; color:var(--amber); display:none;}
+
+  /* footer */
+  footer{border-top:1px solid var(--line); padding:28px 0; color:var(--caption); font-size:12.5px; font-family:var(--mono);}
+  .footer-row{display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px;}
+
+  @media (max-width: 860px){
+    .hero{grid-template-columns:1fr;}
+    .hero h1{font-size:34px;}
+    .proj-grid, .problem-strip, .gov-grid{grid-template-columns:1fr;}
+    .diagram-wrap{grid-template-columns:1fr;}
+    .diagram-canvas{aspect-ratio:4/3.4;}
+    .node-btn{width:102px; font-size:11px; padding:7px 8px;}
+    .contact-grid{grid-template-columns:1fr;}
+    .navlinks{order:3; width:100%; justify-content:flex-start; overflow-x:auto;}
+  }
+</style>
+</head>
+<body class="mode-public">
+
+<nav class="topnav">
+  <div class="navrow">
+    <div class="brand" onclick="showView('home')" role="button" tabindex="0">
+      <div class="brand-mark">RS</div>
+      <div class="brand-name">Rajnish Sinha</div>
+    </div>
+    <div class="navlinks">
+      <button class="navbtn active" data-target="home">Home</button>
+      <button class="navbtn" data-target="projects">Projects</button>
+      <button class="navbtn" data-target="experience">Experience</button>
+      <button class="navbtn" data-target="contact">Contact</button>
+    </div>
+    <div class="vis-toggle">
+      <span class="label-public">Public preview</span>
+      <div class="switch" id="visSwitch" role="switch" aria-checked="false" tabindex="0" aria-label="Toggle full private preview"><div class="knob"></div></div>
+      <span class="label-full">Full preview</span>
+    </div>
+  </div>
+</nav>
+
+<!-- ================= HOME ================= -->
+<section class="view active" id="view-home">
+  <div class="wrap">
+    <div class="hero">
+      <div>
+        <span class="eyebrow">AI Program &amp; Delivery Leader · AI Governance</span>
+        <h1>Program governance you can audit. AI systems you can ship.</h1>
+        <p class="sub">23+ years delivering global digital transformation and e-commerce programs across SAP Commerce, Adobe Commerce, and SFMC — now architecting production multi-agent AI platforms with DPDP and NIST AI RMF controls owned end-to-end.</p>
+        <div class="hero-ctas">
+          <button class="btn btn-primary" onclick="showView('projects')">View flagship AI systems</button>
+          <button class="btn btn-ghost" onclick="showView('experience')">See 23-year track record</button>
+        </div>
+        <div class="creds">
+          <div class="cred-chip"><span class="cred-dot"></span>PMP®</div>
+          <div class="cred-chip"><span class="cred-dot"></span>PMI-ACP®</div>
+          <div class="cred-chip"><span class="cred-dot"></span>IAPP AIGP (In Progress)</div>
+          <div class="cred-chip"><span class="cred-dot"></span>GCP GenAI Leader (In Progress)</div>
+          <div class="cred-chip"><span class="cred-dot"></span>Magento Certified Developer Plus</div>
+          <div class="cred-chip"><span class="cred-dot"></span>MBA — IT</div>
+        </div>
+      </div>
+
+      <div class="mini-diagram" aria-hidden="true">
+        <svg viewBox="0 0 100 100" preserveAspectRatio="none">
+          <line x1="20" y1="24" x2="50" y2="50" stroke="#2A3242" stroke-width="0.6" />
+          <line x1="20" y1="76" x2="50" y2="50" stroke="#2A3242" stroke-width="0.6" />
+          <line x1="80" y1="24" x2="50" y2="50" stroke="#2A3242" stroke-width="0.6" />
+          <line x1="80" y1="76" x2="50" y2="50" stroke="#2A3242" stroke-width="0.6" />
+        </svg>
+        <div class="mini-node" style="left:20%;top:24%;">NIST AI RMF / DPDP</div>
+        <div class="mini-node" style="left:20%;top:76%;">Program Delivery</div>
+        <div class="mini-node hot" style="left:50%;top:50%;">Governed AI Systems</div>
+        <div class="mini-node" style="left:80%;top:24%;">Multi-Agent Orch.</div>
+        <div class="mini-node" style="left:80%;top:76%;">HITL &amp; Eval Gates</div>
+        <div class="mini-pulse" style="left:50%;top:50%;"></div>
+      </div>
+    </div>
+
+    <div style="margin-top:64px;">
+      <div class="section-head">
+        <span class="eyebrow">Featured builds</span>
+        <h2>Production &amp; governed AI systems</h2>
+        <p>Each system architected and governed end-to-end — human-in-the-loop approval gates, deterministic audit trails, RBAC isolation, and token cost telemetry built in from day one.</p>
+      </div>
+      <div class="proj-grid">
+        <div class="proj-card" onclick="openProject('apmo')">
+          <div>
+            <span class="status build">Active Development</span>
+            <h3>AgenticPMO</h3>
+            <p>Governed multi-agent program co-pilot with HITL write gates, two-stage RAG, OWASP LLM01 defense, and DPDP local-first failover.</p>
+          </div>
+          <div class="stack">CrewAI · LiteLLM · ChromaDB · Vertex AI · Ollama</div>
+        </div>
+        <div class="proj-card" onclick="openProject('chub')">
+          <div>
+            <span class="status live">Production</span>
+            <h3>Career Hub</h3>
+            <p>Serverless AI-native learning and career OS featuring a governed multi-model gateway and second-model verification gates.</p>
+          </div>
+          <div class="stack">React · Firebase Gen 2 · Claude · Gemini · DeepSeek</div>
+        </div>
+        <div class="proj-card" onclick="openProject('btrp')">
+          <div>
+            <span class="status live">Production</span>
+            <h3>BTResumeParser</h3>
+            <p>Multi-tenant LLM-powered ATS platform with RBAC-scoped tenancy, structured scoring, and aggregated cost pipelines.</p>
+          </div>
+          <div class="stack">React · Node.js · Firebase · Gemini Pro/Flash</div>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-top:68px;">
+      <div class="section-head">
+        <span class="eyebrow">AI Governance &amp; Operating Models</span>
+        <h2>Governance artifacts &amp; compliance frameworks</h2>
+        <p>Applied frameworks spanning NIST AI RMF, ISO/IEC 42001, EU AI Act, DPDP Act &amp; Rules 2025, OWASP Top 10 for LLM/Agentic Apps, and Google SAIF.</p>
+      </div>
+      <div class="gov-grid">
+        <div class="gov-card">
+          <h4>Agentic Architecture Blueprint &amp; Governance Policy</h4>
+          <p>Defines deterministic human-in-the-loop write boundaries, per-identity tool permissions, and append-only audit trails across autonomous agents.</p>
+        </div>
+        <div class="gov-card">
+          <h4>AI Security Risk Register &amp; Model Review Scorecard</h4>
+          <p>Maps OWASP Top 10 LLM &amp; Agentic risks directly to production controls alongside a 15-question pre-deployment model evaluation gate.</p>
+        </div>
+        <div class="gov-card">
+          <h4>DPDP Data Foundations One-Pager</h4>
+          <p>Maps Digital Personal Data Protection Act obligations per data-lifecycle stage, pairing local-first SQLite/Ollama failover with minimal PII exposure.</p>
+        </div>
+        <div class="gov-card">
+          <h4>AI Engineering Org Design &amp; Portfolio ROI Case</h4>
+          <p>Center of Excellence (CoE) operating topology bridging India GCC engineering pods to global HQ, backed by Build-vs-Buy and token ROI models.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROJECTS INDEX + DETAIL ================= -->
+<section class="view" id="view-projects">
+  <div class="wrap">
+
+    <div id="projects-index">
+      <div class="section-head">
+        <span class="eyebrow">Case studies</span>
+        <h2>Flagship AI systems</h2>
+        <p>Select a system to inspect its interactive architecture — click any component for what it is, why it was chosen, and the trade-off it settled.</p>
+      </div>
+      <div class="proj-grid">
+        <div class="proj-card" onclick="openProject('apmo')">
+          <div>
+            <span class="status build">Active Development</span>
+            <h3>AgenticPMO</h3>
+            <p>Multi-agent program co-pilot that synthesizes RAID triage and executive briefings behind deterministic human approval gates.</p>
+          </div>
+          <div class="stack">CrewAI · LiteLLM · ChromaDB · Vertex AI · Ollama</div>
+        </div>
+        <div class="proj-card" onclick="openProject('chub')">
+          <div>
+            <span class="status live">Production</span>
+            <h3>Career Hub</h3>
+            <p>Role-aware career and learning platform with multi-provider routing, sandboxed numeric verification, and audit archives.</p>
+          </div>
+          <div class="stack">React · Firebase Gen 2 · Claude · Gemini · DeepSeek</div>
+        </div>
+        <div class="proj-card" onclick="openProject('btrp')">
+          <div>
+            <span class="status live">Production</span>
+            <h3>BTResumeParser</h3>
+            <p>Multi-tenant SaaS ATS that parses, scores (0–100), and ranks resumes against job descriptions with tenant-isolated RBAC.</p>
+          </div>
+          <div class="stack">React · Node.js · Firebase · Gemini Pro/Flash</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ---- AgenticPMO detail ---- -->
+    <div class="project-detail" id="project-apmo">
+      <button class="back-link" onclick="closeProject()">← All projects</button>
+      <div class="pd-header">
+        <div>
+          <h2>AgenticPMO — Governed Multi-Agent Program Co-Pilot</h2>
+          <p class="pd-tagline">Synthesizes program health, runs RAID triage, and drafts executive briefings using multi-model routing, two-stage RAG, and deterministic human-in-the-loop approval gates.</p>
+        </div>
+        <span class="status build mono">Active Development</span>
+      </div>
+      <div class="problem-strip">
+        <div class="ps-box"><span class="k">Problem</span><p>Program governance synthesizes scattered HLD/BRD docs and status logs, while unguarded cloud LLMs create data-residency and hallucinated-write risks.</p></div>
+        <div class="ps-box"><span class="k">Who it serves</span><p>Enterprise Program Managers and PMO leaders operating under strict data-privacy (DPDP) and audit requirements.</p></div>
+        <div class="ps-box"><span class="k">What it does</span><p>Routes bulk extraction to Gemini Flash and risk reasoning to Claude Sonnet, emitting policy proposals that only write after human approval.</p></div>
+      </div>
+
+      <div class="diagram-section">
+        <span class="eyebrow">Interactive architecture</span>
+        <h2 style="font-size:20px;margin:10px 0 18px;">Tap a component</h2>
+        <div class="diagram-wrap">
+          <div class="diagram-canvas" id="diagram-apmo">
+            <div class="rbac-boundary" style="left:45%;top:6%;width:50%;height:88%;"></div>
+            <div class="rbac-label" style="left:47%;top:2%;">HITL &amp; Audit Governance Boundary</div>
+          </div>
+          <div class="detail-panel" id="panel-apmo"></div>
+        </div>
+        <p class="diagram-hint">Dashed boundary marks deterministic write gates, OWASP LLM01 defenses, and local-first DPDP failover.</p>
+      </div>
+
+      <div class="fb-table" id="fbtable-apmo"></div>
+
+      <div class="gov-callout">
+        <span class="tag">Governance &amp; compliance (DPDP &amp; OWASP LLM01)</span>
+        <p>Agents never mutate system state directly: they emit structured policy proposals intercepted by a deterministic approval gate with per-identity tool permissions, OWASP LLM01 prompt-injection defenses, append-only audit logs, and local SQLite + Llama 3 failover.</p>
+      </div>
+
+      <div class="evidence">
+        <span class="ev-link"><span class="dot"></span>CTO-Level Architecture Demo &amp; Blueprint</span>
+        <span class="ev-link" data-vis="private"><span class="dot"></span>GitHub Repository (private during active build)</span>
+        <span class="ev-link ev-locked" data-vis="public-only-note">+1 private artifact in full preview</span>
+      </div>
+    </div>
+
+    <!-- ---- Career Hub detail ---- -->
+    <div class="project-detail" id="project-chub">
+      <button class="back-link" onclick="closeProject()">← All projects</button>
+      <div class="pd-header">
+        <div>
+          <h2>Career Hub — AI-Native Learning &amp; Career Platform</h2>
+          <p class="pd-tagline">A serverless, role-aware platform combining a governed multi-model gateway, independent second-model verification, and an append-only mastery audit archive.</p>
+        </div>
+        <span class="status live mono">Production</span>
+      </div>
+      <div class="problem-strip">
+        <div class="ps-box"><span class="k">Problem</span><p>Single-model AI tools suffer from unverified hallucinations, exposed API keys, and runaway per-session token costs.</p></div>
+        <div class="ps-box"><span class="k">Who it serves</span><p>Professionals and learners running structured, assessment-verified upskilling and career transitions.</p></div>
+        <div class="ps-box"><span class="k">What it does</span><p>Routes tasks across Claude, Gemini, and DeepSeek via a server key vault, verifying grades with a second model before updating mastery.</p></div>
+      </div>
+
+      <div class="diagram-section">
+        <span class="eyebrow">Interactive architecture</span>
+        <h2 style="font-size:20px;margin:10px 0 18px;">Tap a component</h2>
+        <div class="diagram-wrap">
+          <div class="diagram-canvas" id="diagram-chub">
+            <div class="rbac-boundary" style="left:45%;top:6%;width:50%;height:88%;"></div>
+            <div class="rbac-label" style="left:47%;top:2%;">Server-Verified Trust Boundary</div>
+          </div>
+          <div class="detail-panel" id="panel-chub"></div>
+        </div>
+        <p class="diagram-hint">Dashed boundary marks server-side key isolation, multi-model cross-checking, and append-only audit logging.</p>
+      </div>
+
+      <div class="fb-table" id="fbtable-chub"></div>
+
+      <div class="gov-callout">
+        <span class="tag">Output verification &amp; cost governance</span>
+        <p>AI output is verified before it counts: correctness-deciding features are restricted to an approved provider shortlist, cross-checked via independent second-model solves and sandboxed numeric checks, and persisted only via server-written audit records.</p>
+      </div>
+
+      <div class="evidence">
+        <a class="ev-link" href="https://github.com/rajnishsi/career-hub" target="_blank" rel="noopener noreferrer"><span class="dot"></span>GitHub — github.com/rajnishsi/career-hub ↗</a>
+        <span class="ev-link"><span class="dot"></span>Playwright E2E Verified Build</span>
+      </div>
+    </div>
+
+    <!-- ---- BTResumeParser detail ---- -->
+    <div class="project-detail" id="project-btrp">
+      <button class="back-link" onclick="closeProject()">← All projects</button>
+      <div class="pd-header">
+        <div>
+          <h2>BTResumeParser — LLM-Powered Multi-Tenant ATS Platform</h2>
+          <p class="pd-tagline">A multi-tenant SaaS platform that parses, scores (0–100), and ranks resumes against job descriptions with Gemini — where the LLM extracts and explains, and recruiters adjudicate.</p>
+        </div>
+        <span class="status live mono">Production</span>
+      </div>
+
+      <div class="problem-strip">
+        <div class="ps-box"><span class="k">Problem</span><p>Recruiting teams lose hours to inconsistent resume layouts that break rule-based parsers and leak cross-tenant candidate data if poorly isolated.</p></div>
+        <div class="ps-box"><span class="k">Who it serves</span><p>Multiple recruiting organizations requiring strict tenant isolation and explainable candidate scoring.</p></div>
+        <div class="ps-box"><span class="k">What it does</span><p>Extracts structured profiles, scores fit (0–100) with transparent rationale, and enforces tenant isolation via RBAC and Auth custom claims.</p></div>
+      </div>
+
+      <div class="diagram-section">
+        <span class="eyebrow">Interactive architecture</span>
+        <h2 style="font-size:20px;margin:10px 0 18px;">Tap a component</h2>
+        <div class="diagram-wrap">
+          <div class="diagram-canvas" id="diagram-btrp">
+            <div class="rbac-boundary" style="left:44%;top:6%;width:50%;height:88%;"></div>
+            <div class="rbac-label" style="left:46%;top:2%;">Multi-tenant RBAC boundary</div>
+          </div>
+          <div class="detail-panel" id="panel-btrp"></div>
+        </div>
+        <p class="diagram-hint">Dashed boundary marks everything scoped by Auth custom claims and Firestore Security Rules.</p>
+      </div>
+
+      <div class="fb-table" id="fbtable-btrp"></div>
+
+      <div class="gov-callout">
+        <span class="tag">Governance &amp; human adjudication</span>
+        <p>Tenant isolation is enforced declaratively via Firebase Auth custom claims and Firestore Security Rules rather than client-side filtering — while keeping human recruiters as final adjudicators over LLM-generated 0–100 fit explanations.</p>
+      </div>
+
+      <div class="evidence">
+        <a class="ev-link" href="https://github.com/rajnishsi/btresumeparser" target="_blank" rel="noopener noreferrer"><span class="dot"></span>GitHub — github.com/rajnishsi/btresumeparser ↗</a>
+        <span class="ev-link" data-vis="private"><span class="dot"></span>Tenant usage &amp; Firestore read metrics (shared on request)</span>
+        <span class="ev-link ev-locked" data-vis="public-only-note">+1 private artifact in full preview</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= EXPERIENCE ================= -->
+<section class="view" id="view-experience">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">23+ years</span>
+      <h2>Program &amp; Delivery Experience</h2>
+      <p>Toggle "Full preview" in the top bar for exact financial figures and portfolio metrics — the public preview keeps figures ranged.</p>
+    </div>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="role">Program Manager <span class="mono" style="color:var(--caption);font-weight:400;font-size:12px;">(Designation: Senior Project Manager)</span></div>
+        <div class="co">Dyson (UK / Global)</div>
+        <div class="dates">Apr 2023 — Present</div>
+        <ul class="tl-bullets">
+          <li>
+            <span data-vis="public-text">Recovered a challenged SAP Commerce (Hybris) program, delivering it six figures under budget by re-baselining scope, tightening vendor governance, and restructuring teams into high-throughput working groups.</span>
+            <span data-vis="full-text" style="display:none;">Recovered a challenged SAP Commerce (Hybris) program and delivered it £102K under budget by re-baselining scope, tightening vendor governance, and restructuring teams into working groups (+10% throughput).</span>
+          </li>
+          <li>
+            <span data-vis="public-text">Launched four new markets on a multi-million-pound global marketplace rollout while keeping 17 concurrent projects on track across time zones.</span>
+            <span data-vis="full-text" style="display:none;">Launched four new markets in a £1.2M marketplace program component and kept 17 concurrent projects on track with one prioritised plan across multiple time zones.</span>
+          </li>
+          <li><strong>Project Payten (Turkey Checkout):</strong> Led Dev, QA, and UAT governance across engineering pods and payment-gateway vendors, delivering <strong>2 months ahead of schedule</strong> with 100% on-time milestones and zero overdue Jira tasks; contained a critical P1 split-payment defect within 24 hours.</li>
+          <li><strong>Salesforce Marketing Cloud &amp; CDP Rollout:</strong> Directed global delivery across ERP, e-commerce, and marketing with Salesforce Professional Services and 4+ engineering pods; absorbed 3 unplanned executive campaigns via CCB/MoSCoW triage and cut campaign launch cycles by 40%.</li>
+          <li>
+            <span data-vis="public-text">Reduced vendor and resource spend through systematic invoice audits against contracted utilization and caught a missing SAP CRM deliverable prior to launch.</span>
+            <span data-vis="full-text" style="display:none;">Cut vendor and resource costs 3% (£10K+) by auditing invoices against contracted rates and utilisation; caught a missing SAP CRM deliverable before launch.</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="tl-item">
+        <div class="role">Program Manager</div>
+        <div class="co">Compunnel Digital</div>
+        <div class="dates">Jan 2020 — Jan 2023</div>
+        <ul class="tl-bullets">
+          <li>Designed and deployed a PMI-aligned Program Management Framework (templates, governance metrics) standardizing delivery across Technology, Staffing, and eCommerce divisions.</li>
+          <li>
+            <span data-vis="public-text">Managed a seven-figure annual client portfolio, growing repeat business by 30% and reaching a 90% resource fill rate using a skill-set matrix.</span>
+            <span data-vis="full-text" style="display:none;">Managed a ~US$1M annual client portfolio: grew repeat business 30% and reached a 90% fill rate using a resource skill-set matrix; led Magento/WordPress delivery behind US$250K annual eCommerce turnover.</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="tl-item">
+        <div class="role">Sr. Project Manager / Project Manager</div>
+        <div class="co">Compunnel Digital</div>
+        <div class="dates">Sep 2015 — Dec 2019</div>
+        <ul class="tl-bullets">
+          <li>Led end-to-end delivery of enterprise IT and e-commerce programs for clients including <strong>Elsevier</strong> and <strong>Red Hat</strong>, governing scope, schedule, cost, risk, UAT, and production handover.</li>
+        </ul>
+      </div>
+
+      <div class="tl-more">
+        <button onclick="toggleEarly(this)">Show earlier roles (2003 – 2015)</button>
+      </div>
+      <div class="tl-early" id="early-roles">
+        <div class="tl-item" style="margin-top:26px;">
+          <div class="role">Project Manager</div>
+          <div class="co">Suntec India Pvt Ltd</div>
+          <div class="dates">2013 — 2015</div>
+        </div>
+        <div class="tl-item">
+          <div class="role">Project Manager / Business Analyst (e-Commerce)</div>
+          <div class="co">Narayan Technologies Pvt Ltd</div>
+          <div class="dates">2010 — 2013</div>
+        </div>
+        <div class="tl-item">
+          <div class="role">Business Analyst / Manager Development</div>
+          <div class="co">Web Store Engineers</div>
+          <div class="dates">2007 — 2010</div>
+        </div>
+        <div class="tl-item">
+          <div class="role">Support Engineer L2</div>
+          <div class="co">Colwell &amp; Salmon</div>
+          <div class="dates">2006 — 2007</div>
+        </div>
+        <div class="tl-item">
+          <div class="role">Support Executive</div>
+          <div class="co">IBM</div>
+          <div class="dates">2003 — 2005</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="view" id="view-contact">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Get in touch</span>
+      <h2>Contact</h2>
+    </div>
+    <div class="contact-grid">
+      <div>
+        <p class="contact-note">Targeting Director / Principal roles in AI Engineering Delivery, Technical Program Management, and Responsible AI Governance. Connect directly via LinkedIn, GitHub, or the message form.</p>
+        <div class="creds" style="margin-top:24px;">
+          <div class="cred-chip"><span class="cred-dot"></span>Bengaluru / Delhi NCR (Open to relocate)</div>
+          <a class="cred-chip" href="https://linkedin.com/in/sinharajnish" target="_blank" rel="noopener noreferrer"><span class="cred-dot"></span>linkedin.com/in/sinharajnish ↗</a>
+          <a class="cred-chip" href="https://github.com/rajnishsi" target="_blank" rel="noopener noreferrer"><span class="cred-dot"></span>github.com/rajnishsi ↗</a>
+          <div class="cred-chip" data-vis="private"><span class="cred-dot"></span>rajnishs@outlook.com</div>
+        </div>
+      </div>
+      <form id="contactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <div class="field"><label for="c-name">Name</label><input id="c-name" name="name" type="text" placeholder="Your name" required /></div>
+        <div class="field"><label for="c-email">Email</label><input id="c-email" name="email" type="email" placeholder="you@company.com" required /></div>
+        <div class="field"><label for="c-msg">Message</label><textarea id="c-msg" name="message" placeholder="Role, advisory inquiry, or architecture discussion..." required></textarea></div>
+        <button type="submit" class="btn btn-primary" id="submitBtn">Send message</button>
+        <div class="form-status" id="formStatus" role="status"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap footer-row">
+    <span>© 2026 Rajnish Sinha — architecture &amp; governance owned end-to-end.</span>
+    <span id="modeStatus">Mode: public preview</span>
+  </div>
+</footer>
+
+<script>
+  // ---------- SPA routing with URL hash support ----------
+  const validViews = ['home', 'projects', 'experience', 'contact'];
+  function showView(id, pushHash = true){
+    if(!validViews.includes(id)) id = 'home';
+    document.querySelectorAll('section.view').forEach(s=>s.classList.remove('active'));
+    document.getElementById('view-'+id).classList.add('active');
+    document.querySelectorAll('.navbtn').forEach(b=>b.classList.remove('active'));
+    const activeBtn = document.querySelector('.navbtn[data-target="'+id+'"]');
+    if(activeBtn) activeBtn.classList.add('active');
+    if(pushHash) history.replaceState(null, '', '#'+id);
+    window.scrollTo({top:0, behavior:'instant'});
+    if(id !== 'projects') closeProject(false);
+  }
+
+  document.querySelectorAll('.navbtn').forEach(btn=>{
+    btn.addEventListener('click', ()=>showView(btn.dataset.target));
+  });
+
+  function openProject(id){
+    showView('projects', false);
+    document.getElementById('projects-index').style.display='none';
+    document.querySelectorAll('.project-detail').forEach(p=>p.classList.remove('active'));
+    const el = document.getElementById('project-'+id);
+    if(el) el.classList.add('active');
+    history.replaceState(null, '', '#projects/'+id);
+    window.scrollTo({top:0, behavior:'instant'});
+  }
+
+  function closeProject(updateHash = true){
+    document.getElementById('projects-index').style.display='block';
+    document.querySelectorAll('.project-detail').forEach(p=>p.classList.remove('active'));
+    if(updateHash) history.replaceState(null, '', '#projects');
+  }
+
+  function handleInitialRoute(){
+    const hash = window.location.hash.replace('#','');
+    if(hash.startsWith('projects/')){
+      const pid = hash.split('/')[1];
+      if(document.getElementById('project-'+pid)){ openProject(pid); return; }
+    }
+    if(validViews.includes(hash)) showView(hash, false);
+  }
+  window.addEventListener('hashchange', handleInitialRoute);
+
+  // ---------- visibility toggle ----------
+  const visSwitch = document.getElementById('visSwitch');
+  function setMode(full){
+    document.body.classList.toggle('mode-full', full);
+    visSwitch.setAttribute('aria-checked', String(full));
+    document.querySelectorAll('[data-vis="public-text"]').forEach(el=>el.style.display = full ? 'none':'inline');
+    document.querySelectorAll('[data-vis="full-text"]').forEach(el=>el.style.display = full ? 'inline':'none');
+    document.querySelectorAll('[data-vis="private"]').forEach(el=>el.style.display = full ? 'inline-flex':'none');
+    document.querySelectorAll('[data-vis="public-only-note"]').forEach(el=>el.style.display = full ? 'none':'inline-flex');
+    document.getElementById('modeStatus').textContent = 'Mode: ' + (full ? 'full (private) preview' : 'public preview');
+  }
+  visSwitch.addEventListener('click', ()=> setMode(!document.body.classList.contains('mode-full')));
+  visSwitch.addEventListener('keydown', (e)=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); visSwitch.click(); }});
+  setMode(false);
+
+  // ---------- early roles toggle ----------
+  function toggleEarly(btn){
+    const el = document.getElementById('early-roles');
+    el.classList.toggle('show');
+    btn.textContent = el.classList.contains('show') ? 'Hide earlier roles' : 'Show earlier roles (2003 – 2015)';
+  }
+
+  // ---------- reusable interactive diagram & F/B builder ----------
+  function renderArchitecture(canvasId, panelId, nodes, edges){
+    const canvas = document.getElementById(canvasId);
+    const panel = document.getElementById(panelId);
+    if(!canvas || !panel) return;
+
+    const svgNS = 'http://www.w3.org/2000/svg';
+    const svg = document.createElementNS(svgNS,'svg');
+    svg.setAttribute('viewBox','0 0 100 100');
+    svg.setAttribute('preserveAspectRatio','none');
+    svg.style.position='absolute'; svg.style.inset='0'; svg.style.width='100%'; svg.style.height='100%';
+    edges.forEach(([a,b])=>{
+      const na = nodes.find(n=>n.id===a), nb = nodes.find(n=>n.id===b);
+      const line = document.createElementNS(svgNS,'line');
+      line.setAttribute('x1',na.x); line.setAttribute('y1',na.y);
+      line.setAttribute('x2',nb.x); line.setAttribute('y2',nb.y);
+      line.setAttribute('stroke','#2A3242'); line.setAttribute('stroke-width','0.45');
+      svg.appendChild(line);
+    });
+    canvas.appendChild(svg);
+
+    function selectNode(n){
+      canvas.querySelectorAll('.node-btn').forEach(b=>b.classList.toggle('selected', b.dataset.id===n.id));
+      panel.innerHTML = `
+        <span class="tag">Selected component</span>
+        <h4>${n.label}</h4>
+        <div class="detail-row"><span class="lbl">What it is</span><p>${n.what}</p></div>
+        <div class="detail-row"><span class="lbl">Why it was chosen</span><p>${n.why}</p></div>
+        <div class="detail-row"><span class="lbl">Trade-off accepted</span><p>${n.trade}</p></div>
+      `;
+    }
+
+    nodes.forEach(n=>{
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className='node-btn'; b.style.left=n.x+'%'; b.style.top=n.y+'%';
+      b.textContent = n.label; b.dataset.id = n.id;
+      b.addEventListener('click', ()=>selectNode(n));
+      canvas.appendChild(b);
+    });
+    selectNode(nodes[0]);
+  }
+
+  function renderFBTable(tableId, rows){
+    const table = document.getElementById(tableId);
+    if(!table) return;
+    rows.forEach(row=>{
+      const div = document.createElement('div');
+      div.className='fb-row';
+      div.innerHTML = `
+        <div class="fb-row-head" role="button" tabindex="0" aria-expanded="false">
+          <div><span class="fb-col-label">Feature</span><div class="fb-feature">${row.f}</div></div>
+          <div><span class="fb-col-label">Benefit</span><div class="fb-benefit">${row.b}</div></div>
+          <div class="fb-chevron">›</div>
+        </div>
+        <div class="fb-row-body"><p>${row.d}</p></div>
+      `;
+      const head = div.querySelector('.fb-row-head');
+      const toggle = ()=>{
+        const open = div.classList.toggle('open');
+        head.setAttribute('aria-expanded', String(open));
+      };
+      head.addEventListener('click', toggle);
+      head.addEventListener('keydown', e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); toggle(); }});
+      table.appendChild(div);
+    });
+  }
+
+  // ---------- 1. AgenticPMO Data ----------
+  renderArchitecture('diagram-apmo', 'panel-apmo', [
+    {id:'crew', x:16, y:50, label:'CrewAI Orchestrator',
+      what:'Coordinates Risk Sentinel and Status Reporter agents with MCP-aligned tool contracts and SSE streaming.',
+      why:'Separates specialized governance reasoning from executive briefing generation.',
+      trade:'Higher orchestration complexity than a single prompt chain, mitigated by strict deterministic contracts.'},
+    {id:'rag', x:34, y:20, label:'Two-Stage RAG',
+      what:'ChromaDB vector retrieval paired with ms-marco-MiniLM cross-encoder re-ranking over HLD/BRD docs.',
+      why:'Cross-encoder re-ranking eliminates false-positive context chunks before LLM synthesis.',
+      trade:'Adds ~120ms retrieval latency, acceptable for asynchronous program reviews.'},
+    {id:'router', x:34, y:80, label:'LiteLLM Router',
+      what:'Routes bulk extraction to Gemini Flash, complex risk reconciliation to Claude Sonnet, and offline fallback to Ollama Llama 3.',
+      why:'Cuts prompt token cost and latency by up to 40% while preserving DPDP local-first sovereignty.',
+      trade:'Requires maintaining prompt compatibility across model families.'},
+    {id:'guard', x:60, y:50, label:'OWASP & HITL Gate',
+      what:'OWASP LLM01 prompt-injection filter and deterministic human approval gate before any state write.',
+      why:'Agents emit policy proposals only — no autonomous write path exists without explicit human sign-off.',
+      trade:'Adds a manual review step, which is intentional for enterprise governance.'},
+    {id:'audit', x:84, y:50, label:'SQLite Audit Log',
+      what:'Append-only local audit log recording tool permissions, token telemetry, and approved decisions.',
+      why:'Zero external network egress for sensitive program data; fully auditable offline.',
+      trade:'Single-node storage tuned for local workstation deployment.'}
+  ], [['crew','rag'],['crew','router'],['rag','guard'],['router','guard'],['guard','audit']]);
+
+  renderFBTable('fbtable-apmo', [
+    {f:'Deterministic HITL Write Gate', b:'Eliminates unauthorized state mutations by autonomous agents', d:'Agents only emit structured policy proposals; a deterministic non-LLM gate executes writes strictly after human approval.'},
+    {f:'Model Tiering & Prompt Caching', b:'Up to 40% reduction in token cost and latency', d:'LiteLLM routes high-volume extraction to Gemini Flash and complex RAID reconciliation to Claude Sonnet with per-interaction cost telemetry.'},
+    {f:'Two-Stage RAG with Cross-Encoder', b:'High-precision grounding across HLD and BRD artifacts', d:'Combines ChromaDB semantic retrieval with ms-marco-MiniLM re-ranking to prevent context dilution.'},
+    {f:'DPDP Local-First Failover', b:'Confidential program records never leave local storage when required', d:'Pairs local SQLite persistence with Ollama (Llama 3) failover for air-gapped or regulated workflows.'}
+  ]);
+
+  // ---------- 2. Career Hub Data ----------
+  renderArchitecture('diagram-chub', 'panel-chub', [
+    {id:'ui', x:16, y:50, label:'React Role-Aware UI',
+      what:'Interactive learning, assessment, and career-matching workspace tested end-to-end with Playwright.',
+      why:'Delivers distinct student, mentor, and admin workflows from a single responsive frontend.',
+      trade:'Requires strict role-claim validation on every backend endpoint.'},
+    {id:'gateway', x:36, y:24, label:'Multi-Model Gateway',
+      what:'Firebase Cloud Functions Gen 2 gateway routing requests across Claude, Gemini, and DeepSeek.',
+      why:'Matches model strengths to task complexity while enforcing an approved provider shortlist.',
+      trade:'Cold starts on Gen 2 functions mitigated via lightweight payloads.'},
+    {id:'vault', x:36, y:76, label:'Write-Only Key Vault',
+      what:'Server-side credential vault with per-quiz cost tracking and budget caps.',
+      why:'Prevents client-side key exposure and bounds inference spend per user session.',
+      trade:'Users must configure keys via server-admin endpoints.'},
+    {id:'verify', x:63, y:50, label:'2nd-Model Verifier',
+      what:'Independent second-model solve, sandboxed numeric check, and human review queue for low-confidence grades.',
+      why:'Prevents single-model grading errors from corrupting learner mastery metrics.',
+      trade:'Doubles inference calls on graded items, offset by routing verification to low-cost Flash/DeepSeek models.'},
+    {id:'mastery', x:84, y:50, label:'Append-Only Audit DB',
+      what:'Firestore mastery store writable exclusively by verified server functions.',
+      why:'Guarantees tamper-proof progression records and full grade lineage.',
+      trade:'Requires schema migrations via Cloud Functions rather than direct client writes.'}
+  ], [['ui','gateway'],['ui','vault'],['gateway','verify'],['vault','verify'],['verify','mastery']]);
+
+  renderFBTable('fbtable-chub', [
+    {f:'Governed Multi-Model Gateway', b:'Prevents vendor lock-in and controls per-session AI spend', d:'Routes tasks across Claude, Gemini, and DeepSeek with correctness-critical paths restricted to an approved shortlist.'},
+    {f:'Second-Model & Numeric Verification', b:'AI output is verified before updating user records', d:'Combines an independent second-model solve with sandboxed numeric validation and human escalation for low-confidence grades.'},
+    {f:'Write-Only Server Key Vault', b:'Zero API key exposure in browser clients', d:'All provider credentials stay locked inside Cloud Functions Gen 2 with per-quiz cost telemetry.'},
+    {f:'Playwright CI/CD Pipeline', b:'Automated regression protection on every GitHub push', d:'GitHub Actions runs end-to-end Playwright suites before deploying updates to production.'}
+  ]);
+
+  // ---------- 3. BTResumeParser Data ----------
+  renderArchitecture('diagram-btrp', 'panel-btrp', [
+    {id:'frontend', x:12, y:50, label:'React + Tailwind UI',
+      what:'Recruiter and tenant-admin dashboard for reviewing parsed resumes and 0–100 fit explanations.',
+      why:'Provides explainable scorecards so recruiters adjudicate every hiring decision.',
+      trade:'No significant trade-off at current tenant scale.'},
+    {id:'auth', x:31, y:20, label:'Firebase Auth Claims',
+      what:'Tenant-scoped identity with custom RBAC role claims.',
+      why:'Integrates natively with Firestore Security Rules — no separate identity broker to maintain.',
+      trade:'Less flexible than dedicated SAML/OIDC federation, acceptable for current SaaS tier.'},
+    {id:'storage', x:31, y:80, label:'Cloud Storage',
+      what:'Isolated storage buckets for original PDF/DOCX resume uploads.',
+      why:'Shares unified IAM and security rule semantics with Firestore.',
+      trade:'Large batch uploads use client-side queue throttling.'},
+    {id:'functions', x:56, y:50, label:'Node.js / Functions API',
+      what:'Stateless orchestration and daily aggregated reporting pipeline.',
+      why:'Pre-aggregating daily tenant metrics sharply reduces Firestore read costs.',
+      trade:'Dashboard summary metrics refresh on a scheduled aggregation cadence.'},
+    {id:'gemini', x:82, y:20, label:'Gemini Pro & Flash',
+      what:'Structured extraction and 0–100 JD fit scoring with natural-language rationale.',
+      why:'Flash handles high-throughput parsing; Pro resolves complex or ambiguous career histories.',
+      trade:'Model abstraction layer decouples prompt schemas from provider SDKs.'},
+    {id:'firestore', x:82, y:80, label:'Firestore (RBAC-Scoped)',
+      what:'Tenant-isolated candidate records and aggregated analytics.',
+      why:'Declarative Security Rules enforce tenant boundaries independently of application code.',
+      trade:'Complex cross-collection analytics handled via daily aggregation pipelines.'}
+  ], [['frontend','auth'],['frontend','storage'],['auth','functions'],['storage','functions'],['functions','gemini'],['functions','firestore']]);
+
+  renderFBTable('fbtable-btrp', [
+    {f:'Multi-Tenant RBAC & Auth Claims', b:'One deployment safely serves isolated recruiting teams', d:'Firebase Auth custom claims and declarative Firestore Security Rules enforce tenant isolation outside application logic.'},
+    {f:'Explainable 0–100 JD Scoring', b:'LLM extracts and explains; human recruiters adjudicate', d:'Gemini Pro/Flash outputs structured skills, experience timelines, and transparent match rationales rather than opaque auto-rejections.'},
+    {f:'Aggregated Daily Reporting Pipeline', b:'Cuts recurring Firestore read costs at scale', d:'Pre-computes tenant dashboard metrics into summary documents instead of scanning raw candidate collections on every page load.'},
+    {f:'Tiered Gemini Pro / Flash Routing', b:'Balances parsing accuracy with low unit economics', d:'Uses Gemini Flash for standard resume ingestion and reserves Gemini Pro for complex multi-role evaluations.'}
+  ]);
+
+  // ---------- Contact form handler (Formspree + mailto fallback) ----------
+  const contactForm = document.getElementById('contactForm');
+  const formStatus = document.getElementById('formStatus');
+  contactForm.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const action = contactForm.getAttribute('action');
+    const name = document.getElementById('c-name').value.trim();
+    const email = document.getElementById('c-email').value.trim();
+    const msg = document.getElementById('c-msg').value.trim();
+
+    if (action.includes('YOUR_FORM_ID')) {
+      const subject = encodeURIComponent(`Portfolio Inquiry from ${name}`);
+      const body = encodeURIComponent(`From: ${name} (${email})\n\n${msg}`);
+      window.location.href = `mailto:rajnishs@outlook.com?subject=${subject}&body=${body}`;
+      formStatus.style.display = 'block';
+      formStatus.textContent = 'Opening your default mail client (replace YOUR_FORM_ID in index.html to enable silent form submission).';
+      return;
+    }
+
+    try {
+      const res = await fetch(action, {
+        method: 'POST',
+        body: new FormData(contactForm),
+        headers: { 'Accept': 'application/json' }
+      });
+      formStatus.style.display = 'block';
+      if (res.ok) {
+        formStatus.textContent = 'Message sent — thank you for reaching out.';
+        contactForm.reset();
+      } else {
+        formStatus.textContent = 'Submission failed. Please connect via LinkedIn instead.';
+      }
+    } catch {
+      formStatus.style.display = 'block';
+      formStatus.textContent = 'Network error. Please connect via LinkedIn instead.';
+    }
+  });
+
+  handleInitialRoute();
+</script>
+</body>
+</html>
